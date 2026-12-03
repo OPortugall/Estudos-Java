@@ -31,5 +31,7 @@ public class Usuario {
         String nome = scanner.nextLine();
 
         System.out.println("Seu nome é: " + nome);
+
+        scanner.close();
     }
 }

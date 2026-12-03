@@ -38,5 +38,7 @@ public class ContaTerminal {
         System.out.println(mensagem);
 
         System.out.println("#".repeat(10) + "Encerrando seu atendimento" + "#".repeat(10));
+
+        sc.close();
     }
 }
