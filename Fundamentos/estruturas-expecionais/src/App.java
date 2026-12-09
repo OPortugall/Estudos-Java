@@ -19,5 +19,6 @@ public class App {
             System.out.println("O campo idade só aceita valores númericos");
         }
 
+        sc.close();
     }
 }
